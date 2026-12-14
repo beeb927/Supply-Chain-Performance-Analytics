@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "967e41e04fc306fe604e2a693f488995a8b41e5047418f8a5c8e4abd6deca784",
+  "source_orders": 99441,
+  "train_purchases_before": "2018-05-01",
+  "train_outcomes_available_before": "2018-06-01",
+  "test_start_inclusive": "2018-06-01",
+  "test_end_exclusive": "2018-09-01",
+  "reviews_per_day_max": 10,
+  "test_days": 90,
+  "test_orders_without_basket_excluded": 86,
+  "train": {
+    "orders": 71023,
+    "labeled": 71023,
+    "late": 5331,
+    "late_rate": 0.07506019176886361
+  },
+  "test": {
+    "orders": 18885,
+    "labeled": 18603,
+    "late": 672,
+    "late_rate": 0.03612320593452669
+  },
+  "state_rate_baseline": {
+    "flagged": 900,
+    "flagged_with_unknown_outcome": 18,
+    "late_orders_flagged": 31,
+    "precision_lower_bound": 0.034444444444444444,
+    "precision_known_outcomes": 0.035147392290249435,
+    "recall_observed_late_orders": 0.046130952380952384,
+    "average_precision_known_outcomes": 0.03808550816057232
+  },
+  "gradient_boosting": {
+    "flagged": 900,
+    "flagged_with_unknown_outcome": 14,
+    "late_orders_flagged": 34,
+    "precision_lower_bound": 0.03777777777777778,
+    "precision_known_outcomes": 0.03837471783295711,
+    "recall_observed_late_orders": 0.050595238095238096,
+    "average_precision_known_outcomes": 0.03389819538425274
+  }
+}
