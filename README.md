@@ -4,6 +4,11 @@ Which Brazilian customer states account for the most late deliveries, and which
 have high late-delivery rates given their order volume?
 
 
+## Decision brief
+
+See the [one-page decision brief](DECISION_BRIEF.md) for state investigation
+priorities and the checks to run before changing delivery operations.
+
 ## Dashboard
 
 ![Delivery performance by state](delivery-overview.png)
