@@ -9,6 +9,10 @@ have high late-delivery rates given their order volume?
 See the [one-page decision brief](DECISION_BRIEF.md) for state investigation
 priorities and the checks to run before changing delivery operations.
 
+## Predict late deliveries
+
+The [late-delivery risk evaluation](LATE_DELIVERY_RISK.md) compares a customer-state baseline and a gradient-boosted model using only checkout features. It fits on earlier orders, scores 18,885 later orders, and reports precision and recall at a capacity of 10 reviews per day. The evaluation includes setup instructions and the published metrics.
+
 ## Dashboard
 
 ![Delivery performance by state](delivery-overview.png)
